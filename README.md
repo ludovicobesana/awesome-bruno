@@ -71,8 +71,8 @@ Bruno users, API developers, QA engineers, and automation teams can use this lis
 
 - [Bruno API Docs](https://github.com/usebruno/bruno-api-docs) - Open-source renderer for API documentation generated from Bruno collections.
 - [Bruno MCP](https://github.com/usebruno/bruno-mcp) - Official Model Context Protocol server for exposing Bruno collections to MCP clients.
-- [FathomPulse](https://fathompulse.app) - Android app that imports Bruno collections (.bru, JSON, YAML) and runs requests, scripts and asserts from a phone, plus scheduled checks with alerts.
 - [Bruno VS Code Extension](https://marketplace.visualstudio.com/items?itemName=bruno-api-client.bruno) - Work with Bruno requests and collections from Visual Studio Code.
+- [FathomPulse](https://fathompulse.app) - Android app that imports Bruno collections (.bru, JSON, YAML) and runs requests, scripts and asserts from a phone, plus scheduled checks with alerts.
 - [IDE Extensions](https://github.com/usebruno/bruno-ide-extensions) - Source repository tracking Bruno editor extensions.
 
 ## Community
